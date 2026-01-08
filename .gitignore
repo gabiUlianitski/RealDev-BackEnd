@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+
+# Environment files - IMPORTANT: contains secrets!
+.env
+.env.local
+.env.production
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+
+# Uploads
+uploads/
+
+# Build
+dist/
+build/
+
+# Misc
+.cache/
+*.tgz
